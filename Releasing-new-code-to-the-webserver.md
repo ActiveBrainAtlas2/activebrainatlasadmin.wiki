@@ -12,7 +12,7 @@ parameters.yaml
 *migrations*
 notebooks/.ipynb_checkpoints*
 </pre>
-1. Login into activebrainatlas.ucsd.edu backup the current code base that works. Copy the directory to your home folder or another tmp directory: `rsync -auv /var/www/activebrainatlas/ ~/tmp/activebrainatlas/
+1. Login into activebrainatlas.ucsd.edu and backup the current code base that works. Copy the directory to your home folder or another tmp directory: `rsync -auv /var/www/activebrainatlas/ ~/tmp/activebrainatlas/`
 1. On your local machine in the same directory with the excludefiles.txt file, do an rsync `rsync -auvn --exclude-from=exclude.files.txt ./activebrainatlas/ activebrainatlas:/var/www/activebrainatlas/` That will test which files you are sending to the server. When you are happy with what is being sent, remove the n from the options in the command above so it looks like `rsync -auv --exclude-from=exclude.files.txt ./activebrainatlas/ activebrainatlas:/var/www/activebrainatlas/`
 1. The code is now on the web server.
 1. Login back to activebrainatlas.ucsd.edu and check the code:
