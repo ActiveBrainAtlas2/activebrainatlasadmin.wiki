@@ -1,5 +1,5 @@
 ### Using rsync to upload new code to the web server
-1. copy this data into a file called excludefiles.txt one directory above your code base:
+1. On your local development machine, copy this data into a file called excludefiles.txt one directory above your code base:
 <pre>
 data
 settings.py
